@@ -359,6 +359,13 @@ a.cite:hover { color: var(--navy); text-decoration-style: solid; }
   .hero-art { display: none; }
 }
 
+@media (max-width: 400px) {
+  .brand-title { font-size: 1.1rem; }
+  .brand-sub { font-size: 0.6rem; letter-spacing: 0.1em; }
+  .nav-toggle { padding: 8px 10px; gap: 8px; }
+  .nav-bar { gap: 12px; }
+}
+
 @media print {
   .site-header, .site-footer, .toc, .jump, .entry-art, .btn { display: none !important; }
   body { background: #fff; }
